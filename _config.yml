@@ -1,0 +1,10 @@
+title: DSPRE
+description: DS Pokémon ROM Editor Reloaded
+theme: minima
+header_pages:
+  - download.md
+  - changelog.md
+  - feedback.md
+  - guides/index.md
+exclude:
+  - README.md
